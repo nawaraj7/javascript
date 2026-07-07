@@ -9,3 +9,12 @@ console.log(isStudent);
 age = 21;
 
 console.log(age);
+
+//varaible action
+
+let firstname = "Rujan";
+let lastname = "Dahal";
+
+let fullname = firstname + " " + lastname;
+
+console.log(fullname);
