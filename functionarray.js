@@ -1,18 +1,18 @@
-let students = [
+let books = [
     {
-        name = "Rujan",
-        age = 20
+        title: "JavaScript",
+        price: 500
     },
     {
-        name = "Abhinas",
-        age = 21
+        title: "React",
+        price: 800
     },
     {
-        name = "Aashish",
-        age = 40
+        title: "Node",
+        price: 700
     }
+];
 
-
-]
-
-console.log(students[1].name);
+console.log(books[0].title);
+console.log(books[1].price);
+console.log(books[2].title);
